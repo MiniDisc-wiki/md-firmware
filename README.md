@@ -48,7 +48,7 @@ Minor patches may have been applied to the firmware (using soft patches), so dum
 | v1.2                  | MZ-N510                                                        |
 | v1.3                  | MZ-N10, MZ-NE410                                               |
 | v1.4                  | MZ-N910                                                        |
-| v1.5                  | MZ-N510                                                        |
+| v1.5                  | MZ-N510, MZ-NF610                                              |
 | v1.6                  | MZ-N10, MZ-NE410, MZ-N510, MZ-NF520D, MZ-NF610, MZ-N710, MZ-N910, AIWA AM-NX9 |
 | v1.0                  | MZ-N920 (v1.0 for the N920 seems to be newer than v1.6)        |
 | _Note_                | _CXD2678 and CXD2680 devices share the same firmware_          |
